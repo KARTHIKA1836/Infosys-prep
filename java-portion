@@ -1,1 +1,534 @@
 
+INFOSYS SYSTEMS ENGINEER – JAVA PREPARATION ROADMAP
+
+Role: Systems Engineer – Trainee
+Programming Language: Java
+Objective: Build strong Java fundamentals, OOP concepts, coding skills and practical development knowledge for training assessments and technical evaluations.
+
+---
+
+1. JAVA FUNDAMENTALS
+
+Introduction to Java
+
+- What is Java?
+- Features of Java
+- Java Architecture
+- JDK, JRE and JVM
+- Java Compilation and Execution
+- Bytecode
+- Platform Independence
+- Java vs C++
+- Java Program Structure
+- main() Method
+
+Variables and Data Types
+
+- Primitive Data Types
+- Non-Primitive Data Types
+- Variable Declaration and Initialization
+- Local Variables
+- Instance Variables
+- Static Variables
+- Type Casting
+- Type Conversion
+- Constants
+- Wrapper Classes
+- Autoboxing and Unboxing
+
+Operators
+
+- Arithmetic Operators
+- Relational Operators
+- Logical Operators
+- Assignment Operators
+- Unary Operators
+- Ternary Operator
+- Bitwise Operators
+- Shift Operators
+- Operator Precedence
+
+Control Statements
+
+- if
+- if-else
+- Nested if
+- else-if Ladder
+- switch
+- for Loop
+- while Loop
+- do-while Loop
+- break
+- continue
+- return
+
+---
+
+2. ARRAYS AND STRINGS
+
+Arrays
+
+- Introduction to Arrays
+- One-Dimensional Arrays
+- Two-Dimensional Arrays
+- Multidimensional Arrays
+- Array Initialization
+- Array Traversal
+- Array Searching
+- Array Sorting
+- Enhanced for Loop
+- Arrays Class
+- Array Copying
+
+Strings
+
+- String Creation
+- String Immutability
+- String Constant Pool
+- String vs StringBuilder vs StringBuffer
+- Common String Methods
+- String Comparison
+- equals() vs ==
+- substring()
+- charAt()
+- indexOf()
+- split()
+- trim()
+- toLowerCase()
+- toUpperCase()
+
+Practice Programs
+
+1. Reverse a Number
+2. Palindrome Number
+3. Prime Number
+4. Armstrong Number
+5. Factorial
+6. Fibonacci Series
+7. Reverse a String
+8. String Palindrome
+9. Count Vowels and Consonants
+10. Find Duplicate Characters
+11. Find Second Largest Element
+12. Remove Duplicates from an Array
+13. Find Missing Number
+14. Sort an Array
+15. Matrix Addition and Multiplication
+
+---
+
+3. OBJECT-ORIENTED PROGRAMMING (OOP)
+
+Classes and Objects
+
+- Class Definition
+- Object Creation
+- Instance Variables
+- Instance Methods
+- Static Variables and Methods
+- Object Initialization
+- Constructors
+- Default Constructor
+- Parameterized Constructor
+- Constructor Overloading
+- this Keyword
+- static Keyword
+
+Four Pillars of OOP
+
+1. Encapsulation
+
+- Data Hiding
+- Getters and Setters
+- Access Modifiers
+
+2. Inheritance
+
+- Single Inheritance
+- Multilevel Inheritance
+- Hierarchical Inheritance
+- Multiple Inheritance through Interfaces
+- super Keyword
+- Method Overriding
+
+3. Polymorphism
+
+- Compile-Time Polymorphism
+- Method Overloading
+- Runtime Polymorphism
+- Method Overriding
+- Dynamic Method Dispatch
+
+4. Abstraction
+
+- Abstract Classes
+- Abstract Methods
+- Interfaces
+- Interface Implementation
+- Default Methods
+- Static Interface Methods
+
+Additional OOP Concepts
+
+- Association
+- Aggregation
+- Composition
+- IS-A Relationship
+- HAS-A Relationship
+- Early Binding
+- Late Binding
+- Access Modifiers
+- final Keyword
+
+---
+
+4. EXCEPTION HANDLING
+
+- What is an Exception?
+- Exception vs Error
+- Checked Exceptions
+- Unchecked Exceptions
+- try Block
+- catch Block
+- finally Block
+- throw Keyword
+- throws Keyword
+- Multiple Catch Blocks
+- Nested try-catch
+- Custom Exceptions
+- Exception Propagation
+- Try-with-Resources
+
+Practice:
+
+1. ArithmeticException Handling
+2. NullPointerException Handling
+3. ArrayIndexOutOfBoundsException
+4. Custom Age Validation Exception
+5. Multiple Exception Handling
+
+---
+
+5. COLLECTION FRAMEWORK
+
+Introduction
+
+- What is Collection Framework?
+- Collection Hierarchy
+- Iterable Interface
+- Collection Interface
+
+List
+
+- ArrayList
+- LinkedList
+- Vector
+- Stack
+- List Operations
+- ArrayList vs LinkedList
+
+Set
+
+- HashSet
+- LinkedHashSet
+- TreeSet
+- Duplicate Handling
+- Sorted Sets
+
+Queue
+
+- Queue Interface
+- PriorityQueue
+- Deque
+- ArrayDeque
+
+Map
+
+- HashMap
+- LinkedHashMap
+- TreeMap
+- Hashtable
+- HashMap vs Hashtable
+- HashMap vs TreeMap
+
+Important Concepts
+
+- Iterator
+- ListIterator
+- Comparable
+- Comparator
+- Collections Class
+- Generics
+- Fail-Fast Iterators
+
+Practice:
+
+1. Remove Duplicates Using HashSet
+2. Frequency Count Using HashMap
+3. Sort a List
+4. Find Duplicate Elements
+5. Find First Non-Repeating Character
+6. Sort Objects Using Comparator
+
+---
+
+6. IMPORTANT JAVA KEYWORDS
+
+Understand the purpose and usage of:
+
+- this
+- super
+- static
+- final
+- abstract
+- interface
+- extends
+- implements
+- private
+- public
+- protected
+- synchronized
+- volatile
+- transient
+- native
+- instanceof
+
+---
+
+7. ADVANCED JAVA CONCEPTS
+
+Memory Management
+
+- Stack Memory
+- Heap Memory
+- Method Area
+- Garbage Collection
+- Garbage Collector
+- Object Lifecycle
+- Memory Leaks
+
+Multithreading
+
+- Process vs Thread
+- Thread Lifecycle
+- Creating Threads
+- Thread Class
+- Runnable Interface
+- start() vs run()
+- sleep()
+- join()
+- Synchronization
+- Thread Safety
+- Deadlock
+- wait(), notify(), notifyAll()
+
+File Handling
+
+- File Class
+- FileReader
+- FileWriter
+- BufferedReader
+- BufferedWriter
+- InputStream
+- OutputStream
+- Serialization
+- Deserialization
+
+Java 8 Features
+
+- Lambda Expressions
+- Functional Interfaces
+- Predicate
+- Function
+- Consumer
+- Supplier
+- Method References
+- Stream API
+- filter()
+- map()
+- sorted()
+- collect()
+- reduce()
+- forEach()
+- Optional Class
+- Default Methods
+- Date and Time API
+
+Additional Modern Java Concepts
+
+- var
+- Records
+- Switch Expressions
+- Text Blocks
+- Sealed Classes
+- Pattern Matching
+
+---
+
+8. DATABASE CONNECTIVITY – JDBC
+
+- Introduction to JDBC
+- JDBC Architecture
+- JDBC Drivers
+- DriverManager
+- Connection
+- Statement
+- PreparedStatement
+- ResultSet
+- CRUD Operations
+- Database Connection
+- SQL Injection Prevention
+- Transaction Management
+- commit()
+- rollback()
+
+---
+
+9. BASIC BACKEND DEVELOPMENT
+
+Understand the fundamentals of:
+
+- Introduction to Servlets
+- Servlet Lifecycle
+- HTTP Methods
+- GET vs POST
+- Request and Response
+- Introduction to Spring Framework
+- Spring Boot Basics
+- Dependency Injection
+- REST API Fundamentals
+- Controller, Service and Repository Layers
+- Spring Data JPA Basics
+- Entity and Repository
+- Basic CRUD API Development
+- Maven Basics
+- Postman API Testing
+
+---
+
+10. JAVA CODING INTERVIEW QUESTIONS
+
+Basic Level
+
+1. Reverse a Number
+2. Check Prime Number
+3. Check Palindrome
+4. Find Factorial
+5. Generate Fibonacci Series
+6. Check Armstrong Number
+7. Find GCD and LCM
+8. Sum of Digits
+9. Swap Two Numbers
+10. Find Largest of Three Numbers
+
+Arrays
+
+1. Find Second Largest Element
+2. Find Missing Number
+3. Remove Duplicates
+4. Move Zeroes
+5. Rotate Array
+6. Find Duplicate Elements
+7. Two Sum
+8. Maximum Subarray Sum
+9. Merge Two Sorted Arrays
+10. Find Majority Element
+
+Strings
+
+1. Reverse a String
+2. Check String Palindrome
+3. Check Anagram
+4. Count Character Frequency
+5. Find First Non-Repeating Character
+6. Remove Duplicate Characters
+7. Reverse Words in a String
+8. Find Longest Word
+9. Longest Common Prefix
+10. Longest Substring Without Repeating Characters
+
+Collections
+
+1. Sort ArrayList
+2. Remove Duplicates Using HashSet
+3. Count Frequency Using HashMap
+4. Sort HashMap by Values
+5. Find Common Elements Between Lists
+
+---
+
+11. FOUR-WEEK JAVA PREPARATION PLAN
+
+Week 1 – Core Java
+
+- Java Fundamentals
+- Variables and Operators
+- Control Statements
+- Arrays
+- Strings
+- Basic Java Programs
+
+Week 2 – OOP and Collections
+
+- Classes and Objects
+- Constructors
+- Four OOP Pillars
+- Inheritance and Polymorphism
+- Exception Handling
+- Collections Framework
+
+Week 3 – Advanced Java
+
+- Memory Management
+- Multithreading
+- File Handling
+- Java 8 Features
+- Lambda Expressions
+- Stream API
+- Functional Interfaces
+
+Week 4 – Practical Java
+
+- JDBC
+- SQL Integration
+- Spring Boot Basics
+- REST API Development
+- CRUD Operations
+- Java Coding Assessments
+- Mock Interviews
+
+---
+
+12. DAILY JAVA STUDY ROUTINE
+
+1. 30 minutes – Learn Java concepts.
+2. 30 minutes – Practise coding examples.
+3. 30 minutes – Solve Java interview questions.
+4. 15 minutes – Revise theory.
+5. 15 minutes – Explain concepts verbally.
+
+Total: 2 hours per day.
+
+---
+
+FINAL PREPARATION CHECKLIST
+
+- [ ] Java Fundamentals
+- [ ] Arrays and Strings
+- [ ] OOP Concepts
+- [ ] Exception Handling
+- [ ] Collections Framework
+- [ ] Java Keywords
+- [ ] Memory Management
+- [ ] Multithreading
+- [ ] File Handling
+- [ ] Java 8 Features
+- [ ] JDBC
+- [ ] Spring Boot Basics
+- [ ] REST APIs
+- [ ] Java Coding Problems
+- [ ] Technical Interview Questions
+
+FINAL GOAL: Become confident in Core Java, understand OOP thoroughly, write efficient Java programs, work with collections, understand backend development and become prepared for Infosys Systems Engineer trainee assessments.
+
+Remember: Learn the concept, implement it in Java, practise questions and explain your logic. Focus on practical understanding rather than memorizing definitions.
